@@ -1,0 +1,20 @@
+@import 'mixins';
+
+// Example usage of the mixins
+
+body {
+  @include body-text(1rem, 400, #c29595, 'Inter, system-ui, sans-serif', 1.6);
+}
+
+h1 {
+  @include heading-style(2.5rem, 800, #07c217, 'Inter, system-ui, sans-serif', 1.1);
+}
+
+h2 {
+  @include heading-style(1.75rem, 700);
+}
+
+p.lead {
+  @include body-text(1.125rem, 400, #853030, 'Inter, system-ui, sans-serif', 1.6);
+  margin-bottom: 1.25rem;
+}

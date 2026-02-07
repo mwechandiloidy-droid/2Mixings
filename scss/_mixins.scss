@@ -1,0 +1,37 @@
+/// Heading style mixin
+///
+/// A flexible heading mixin for SASS with sensible defaults.
+///
+/// @param {String} $size - Font size (e.g. 2rem, 32px)
+/// @param {Number} $weight - Font weight (e.g. 700)
+/// @param {Color} $color - Text color
+/// @param {String} $family - Font family
+/// @param {Number} $line-height - Line height (unitless recommended)
+@mixin heading-style($size: 2rem, $weight: 700, $color: #9617177a, $family: 'Helvetica, Arial, sans-serif', $line-height: 1.2) {
+  font-family: $family;
+  font-size: $size;
+  font-weight: $weight;
+  line-height: $line-height;
+  color: $color;
+  margin: 0 0 0.5em;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/// Body text mixin
+///
+/// A simple mixin to standardize body/copy typography.
+///
+/// @param {String} $size - Font size (default 1rem)
+/// @param {Number} $weight - Font weight (default 400)
+/// @param {Color} $color - Text color
+/// @param {String} $family - Font family
+/// @param {Number} $line-height - Line height
+@mixin body-text($size: 1rem, $weight: 400, $color: #111363, $family: 'Georgia, serif', $line-height: 1.6) {
+  font-family: $family;
+  font-size: $size;
+  font-weight: $weight;
+  line-height: $line-height;
+  color: $color;
+  margin: 0 0 1em;
+}
